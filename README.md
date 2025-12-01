@@ -1,6 +1,6 @@
 # Development-Only License
 
-Copyright (c) [YEAR] [YOUR NAME / COMPANY]
+Copyright (c) 2026 Aiman Almureish
 
 This extension/software (“Software”) is provided **strictly for development, testing, and educational purposes only**.
 
