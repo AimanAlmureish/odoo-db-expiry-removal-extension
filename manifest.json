@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Hide Odoo DB Expiration Panel",
+  "version": "1.0",
+  "description": "Hides the database expiration alert panel on pages.",
+  "icons": {
+    "48": "icon48.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content_script.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
